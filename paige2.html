@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>main</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-800">
+
+    <section class="bg-slate-300 max-w-md min-h-screen mx-auto">
+        <nav class="flex justify-around">
+            <img class="w-12" src="./Payoo-MFS-Resources-main/assets/Group.png" alt="">
+            <div>
+                <h1 class="text-2xl">$<span id="main-amount">4500</span></h1>
+                <p class="border rounded-sm py-1" id="avallable">avallable balanc</p>
+            </div>
+            <button class="btn">Login</button>
+        </nav>
+        <section class="py-3">
+            <h1 class="text-3xl">Welcome to payooo!</h1>
+            <p class="text-1xl py-4">
+                Enjoy easy and conveniet financial services with us.
+                <br> Cashout charge is low and
+            </p>
+
+            <div class="cards grid grid-cols-3 mt-14 gap-3 ">
+                <div id="add-mony" class="border rounded-sm text-center box py-3">
+                    <img class="mx-auto" src="./Payoo-MFS-Resources-main/assets/wallet1.png" alt="">
+                    <h1>Add money</h1>
+                </div>
+                <div id="Cash-out" class="border rounded-sm text-center box py-3">
+                    <img class="mx-auto" src="./Payoo-MFS-Resources-main/assets/send1.png" alt="">
+                    <h1>Cashout</h1>
+                </div>
+                <div class="border rounded-sm  text-center box py-3">
+                    <img class="mx-auto" src="./Payoo-MFS-Resources-main/assets/money1.png" alt="">
+                    <h1>Transter</h1>
+                </div>
+                <div class=" rounded-sm border box py-3 text-center">
+                    <img class="mx-auto" src="./Payoo-MFS-Resources-main/assets/bonus1.png" alt="">
+                    <h1>Get Bonus</h1>
+                </div>
+                <div class="border rounded-sm text-center py-3">
+                    <img class="mx-auto" src="./Payoo-MFS-Resources-main/assets/purse1.png" alt="">
+                    <h1>Pay Bill</h1>
+                </div>
+                <div class="border box rounded py-3 text-center">
+                    <img class="mx-auto" src="./Payoo-MFS-Resources-main/assets/transaction1.png" alt="">
+                    <h1>Transaction</h1>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h1>Add money</h1>
+            <div class="card flex justify-center items-center w-full max-w- shrink-0 shadow-4xl text-center">
+                <legend>Select Bank</legend>
+                <select class="select w-60 rounded-lg">
+                    <option disabled selected>Select Your Bank</option>
+                    <option>AB Bank</option>
+                    <option>Islame Bank</option>
+                    <option>UCB Bank</option>
+                </select>
+                <div id="add-money" class="card-body shadow-4xl rounded-md bg-slate-200">
+                    <h1 class="text-3xl"> Add money</h1>
+                    <fieldset class="fieldset">
+                        
+                        <label class="label">Account Nomber</label>
+                        <input value="14725836914" id="accountNumber" type="number" class="input h-7"
+                            placeholder="Account Number" required />
+
+                         <label class="label">Amount</label>
+                        <input id="Amount" type="number" class="input h-7"
+                            placeholder="Amount" required />
+
+                        <label class="label">Account Password</label>
+                        <input id="pin" type="password" class="input h-7" placeholder="Account Password" required />
+                        <div><a class="link link-hover">Forgot password?</a></div>
+
+                        <button id="add-money" class="btn btn-neutral mt-4">Add money</button>
+                    </fieldset>
+                
+        </section>
+        <section  id="cahs-out-fild" class="card flex justify-center items-center w-full max-w- shrink-0 shadow-4xl text-center">
+              <div class="card flex justify-center items-center w-full max-w- shrink-0 shadow-4xl text-center">
+                <fieldset class="fieldset">
+                      <h1 class="text-3xl">Cash-out</h1>  
+                        <label class="label">Account Nomber</label>
+                        <input value="14725836914" id="accountNumber" type="number" class="input h-7"
+                            placeholder="Account Number" required />
+
+                         <label class="label">Amount</label>
+                        <input id="cash-Amount" type="number" class="input h-7"
+                            placeholder="Amount" required />
+
+                        <label class="label">Account Password</label>
+                        <input id="cash-out-pin" type="password" class="input h-7" placeholder="Account Password" required />
+                        <div><a class="link link-hover">Forgot password?</a></div>
+
+                        <button id="cash-out-mony" class="btn btn-neutral mt-4">Add money</button>
+                    </fieldset>
+                
+              </div>
+        </section>
+                
+    </section>
+    <script src="./script/addMony.js"></script>
+    <script src="./script/toggle.js"></script>
+    <script src="./script/cashOut.js"></script>
+</body>
+
+</html>

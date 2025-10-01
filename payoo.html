@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>payoo</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-800 ">
+
+  <header>
+    <section class="bg-slate-300 max-w-md max-h-screen mx-auto py-40">
+      <nav class=" flex justify-center items-center">
+        <div class=" flex justify-center items-center mb-10 relative w-9/12">
+          <img class="w-70 absolute" src="./Payoo-MFS-Resources-main/assets/bg.png" alt="">
+          <img src="./Payoo-MFS-Resources-main/assets/Group.png" alt="">
+        </div>
+      </nav>
+    </section>
+
+    <form class=" mx-auto flex justify-center items-center card bg-base-100 w-full max-w-md shrink-0 shadow-2xl">
+      <div class="card-body">
+        <fieldset class="fieldset">
+          <label class="label">Account NO</label>
+          <input value="14725836914" id="accountNumber" type="number" class="input h-7" placeholder="Account Number"
+            required />
+          <label class="label">Account Password</label>
+          <input id="pin" type="password" class="input h-7" placeholder="Account Password" required />
+          <div><a class="link link-hover">Forgot password?</a></div>
+          <button id="Login-form" class="btn btn-neutral mt-4">Login</button>
+        </fieldset>
+      </div>
+      </div>
+      </div>
+    </form>
+  </header>
+
+
+  <script src="/script/login.js"></script>
+</body>
+
+</html>
